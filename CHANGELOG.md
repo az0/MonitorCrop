@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.0-beta.az0.1 (2026-12-25)
+
+- The az0 fork builds and publishes Windows packages with GitHub Actions. Updated version labels and download links for this fork.
+- Includes the upstream fix that preserves changes to other monitors during interrupted trial recovery.
+
 ## v0.1.0-beta
 
 First beta for Windows 11 x64.

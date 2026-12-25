@@ -2,7 +2,7 @@
 # Copyright (C) 2026 MonitorCrop contributors
 # Build the portable EXE from the allowlisted source archive in a clean local folder.
 $ErrorActionPreference = 'Stop'
-$tag = 'MonitorCrop-v0.1.0-beta'
+$tag = 'MonitorCrop-v0.1.0-beta.az0.1'
 $dist = Join-Path $PSScriptRoot 'dist'
 $null = New-Item -ItemType Directory -Force -Path $dist
 $stage = Join-Path $PSScriptRoot ('bin\pack\' + [IO.Path]::GetRandomFileName())
@@ -52,7 +52,7 @@ foreach ($file in $manifest) {
 & (Join-Path $clean 'test.ps1')
 $exe = Join-Path $portable 'MonitorCrop.exe'
 Copy-Item -LiteralPath (Join-Path $clean 'bin\x64\MonitorCrop.exe') -Destination $exe
-if ((Get-Item -LiteralPath $exe).VersionInfo.ProductVersion -ne '0.1.0-beta') { throw 'Incorrect product version.' }
+if ((Get-Item -LiteralPath $exe).VersionInfo.ProductVersion -ne '0.1.0-beta.az0.1') { throw 'Incorrect product version.' }
 Copy-Item -LiteralPath $sourceZip -Destination $portable
 [IO.Compression.ZipFile]::CreateFromDirectory($portable, $binaryZip)
 $lines = foreach ($asset in @($sourceZip,$binaryZip,$exe)) {

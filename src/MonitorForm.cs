@@ -46,7 +46,7 @@ namespace MonitorCrop
             this.store = store;
             profiles = new ProfileStore(store.Root);
             Ui.Prepare(this, 940, 652);
-            Text = "MonitorCrop   ·   v0.1.0-beta";
+            Text = "MonitorCrop   ·   v0.1.0-beta.az0.1";
             StartPosition = FormStartPosition.CenterScreen;
             KeyPreview = true;
             BuildLayout();
@@ -91,7 +91,7 @@ namespace MonitorCrop
         {
             Ui.Put(this, new PictureBox { Image = Icon.ToBitmap(), SizeMode = PictureBoxSizeMode.Zoom }, 25, 16, 36, 36);
             Ui.Label(this, "MonitorCrop", 69, 9, 168, 45, 18, true);
-            Ui.Label(this, "v0.1.0-beta", 232, 15, 113, 36, 9.5f);
+            Ui.Label(this, "v0.1.0-beta.az0.1", 232, 15, 180, 36, 9.5f);
             diagnostics = Ui.Button(this, "", 539, 15, 144, 37, 3);
             Bind(diagnostics, "Diagnostics", "Diagnostyka");
             diagnostics.Click += delegate { Guard(ShowDiagnostics); };

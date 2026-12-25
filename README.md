@@ -1,6 +1,6 @@
 # <img src="docs/logo.png" width="40" height="40" alt=""> MonitorCrop
 
-**Windows 11 x64** · [Download the latest beta](https://github.com/kubastrony15-star/MonitorCrop/releases/download/v0.1.0-beta/MonitorCrop-v0.1.0-beta-win-x64.zip) · [All releases and checksums](https://github.com/kubastrony15-star/MonitorCrop/releases) · [Polski](README.pl.md) · [FAQ](FAQ.md) · [Changelog](CHANGELOG.md)
+**Windows 11 x64** · [Download the latest beta](https://github.com/az0/MonitorCrop/releases/download/v0.1.0-beta.az0.1/MonitorCrop-v0.1.0-beta.az0.1-win-x64.zip) · [All releases and checksums](https://github.com/az0/MonitorCrop/releases) · [Polski](README.pl.md) · [FAQ](FAQ.md) · [Changelog](CHANGELOG.md)
 
 MonitorCrop moves the Windows desktop away from a damaged edge of a monitor. Set the number of unusable pixels on each side. Windows then uses the smaller rectangle for the desktop, taskbar and mouse pointer. On supported drivers, each desktop pixel maps to one panel pixel at the original signal timing.
 
@@ -20,7 +20,7 @@ Hardware testing covers [one dual-monitor system](#tested-hardware-and-limits). 
 
 ## Install
 
-1. Download `MonitorCrop-v0.1.0-beta-win-x64.zip` from the [beta release](https://github.com/kubastrony15-star/MonitorCrop/releases/tag/v0.1.0-beta).
+1. Download `MonitorCrop-v0.1.0-beta.az0.1-win-x64.zip` from the [beta release](https://github.com/az0/MonitorCrop/releases/tag/v0.1.0-beta.az0.1).
 2. Extract the archive and run **MonitorCrop.exe** as a regular user. The app is portable and unsigned. The ZIP includes the matching source, documentation and license.
 
 ## Fit the desktop

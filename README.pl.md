@@ -1,6 +1,6 @@
 # <img src="docs/logo.png" width="40" height="40" alt=""> MonitorCrop
 
-**v0.1.0-beta** · Windows 11 x64 · [English](README.md) · [FAQ](FAQ.pl.md) · [Wydania](https://github.com/kubastrony15-star/MonitorCrop/releases)
+**v0.1.0-beta.az0.1** · Windows 11 x64 · [English](README.md) · [FAQ](FAQ.pl.md) · [Wydania](https://github.com/az0/MonitorCrop/releases)
 
 MonitorCrop to mały program dla monitorów z uszkodzoną krawędzią lub narożnikiem. Zamiast rozciągać obraz albo chować część paska zadań, przenosi pulpit na sprawny obszar ekranu w obrębie dotychczasowego sygnału.
 
@@ -16,7 +16,7 @@ Projekt zaczął się od uszkodzonego monitora AOC 240 Hz. Po odcięciu 322 kolu
 
 ## Pobieranie i wymagania
 
-Pobierz paczkę Windows x64 z zakładki [Wydania](https://github.com/kubastrony15-star/MonitorCrop/releases). Rozpakuj archiwum i uruchom `MonitorCrop.exe`. Nie trzeba instalować programu ani zwykle nadawać mu uprawnień administratora. Beta nie ma podpisu cyfrowego; w paczce są też odpowiadające jej źródła.
+Pobierz paczkę Windows x64 z zakładki [Wydania](https://github.com/az0/MonitorCrop/releases). Rozpakuj archiwum i uruchom `MonitorCrop.exe`. Nie trzeba instalować programu ani zwykle nadawać mu uprawnień administratora. Beta nie ma podpisu cyfrowego; w paczce są też odpowiadające jej źródła.
 
 Potrzebujesz Windows 11 x64, .NET Framework 4.8 lub nowszego i lokalnej sesji pulpitu. Przy kilku ekranach wybierz tryb **Rozszerz**, nie Duplikuj. Sterownik musi obsługiwać potrzebną rozdzielczość i wirtualny obraz pulpitu.
 
